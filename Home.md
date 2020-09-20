@@ -18,6 +18,6 @@ http://incompleteideas.net/
 ### 使用方法
 ## MJ的 rayproject
 ### 访问链接
-[MJ](https://github.com/ray-project/ray)
+[MJ的Ray](https://github.com/ray-project/ray)
 ### 介绍
 Ray provides a simple, universal API for building distributed applications.
