@@ -9,7 +9,13 @@ Richard的电子书：
 ## Richard的教学参考资料
 http://incompleteideas.net/
 
-# 实际案例
+# 工具和案例
+
+##  RL glue
+### 介绍
+
+[RL-Glue: Language-Independent Software for Reinforcement-Learning Experiments](https://www.jmlr.org/papers/v10/tanner09a.html)
+### 使用方法
 ## MJ的 rayproject
 ### 访问链接
 [MJ](https://github.com/ray-project/ray)
