@@ -9,8 +9,8 @@ Richard的电子书：
 ## Richard的教学参考资料
 http://incompleteideas.net/
 ## 参考教学资料
-* [台湾大学李宏毅教授的课程](http://speech.ee.ntu.edu.tw/~tlkagk/courses_ML20.html)
-
+* [台湾大学李宏毅教授的课程2020含练习](http://speech.ee.ntu.edu.tw/~tlkagk/courses_ML20.html)
+* [台湾大学李宏毅教授的课程2021幻灯片](https://speech.ee.ntu.edu.tw/~hylee/ml/2021-spring.html)
 # 工具和案例
 
 ##  RL glue
