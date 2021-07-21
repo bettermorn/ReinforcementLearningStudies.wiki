@@ -8,6 +8,8 @@ Richard的电子书：
 [Richard的电子书 强化学习导论](https://web.stanford.edu/class/psych209/Readings/SuttonBartoIPRLBook2ndEd.pdf)
 ## Richard的教学参考资料
 http://incompleteideas.net/
+## 参考教学资料
+* [台湾大学李宏毅教授的课程](http://speech.ee.ntu.edu.tw/~tlkagk/courses_ML20.html)
 
 # 工具和案例
 
@@ -30,4 +32,3 @@ Ray provides a simple, universal API for building distributed applications.
 
 ### 典型案例
 * [Emergent Tool Use from Multi-Agent Interaction](https://openai.com/blog/emergent-tool-use/)
-* [台湾大学李宏毅教授的课程](http://speech.ee.ntu.edu.tw/~tlkagk/courses_ML20.html)
