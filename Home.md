@@ -25,8 +25,9 @@ Ray provides a simple, universal API for building distributed applications.
 ### 访问链接
 [OpenAI](https://openai.com/)
 ### 开源代码
-* [gym： A toolkit for developing and comparing reinforcement learning algorithms.] (https://github.com/openai/gym)
-* [spinningup:an educational resource produced by OpenAI that makes it easier to learn about deep reinforcement learning](https://github.com/openai/spinningup)
+* [gym： A toolkit for developing and comparing reinforcement learning algorithms.](https://github.com/openai/gym)
+* [spinningup: an educational resource produced by OpenAI that makes it easier to learn about deep reinforcement learning](https://github.com/openai/spinningup)
 
 ### 典型案例
 * [Emergent Tool Use from Multi-Agent Interaction](https://openai.com/blog/emergent-tool-use/)
+* [台湾大学李宏毅教授的课程](http://speech.ee.ntu.edu.tw/~tlkagk/courses_ML20.html)
