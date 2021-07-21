@@ -21,3 +21,12 @@ http://incompleteideas.net/
 [MJ的Ray](https://github.com/ray-project/ray)
 ### 介绍
 Ray provides a simple, universal API for building distributed applications.
+## OpenAI
+### 访问链接
+[OpenAI](https://openai.com/)
+### 开源代码
+* [gym： A toolkit for developing and comparing reinforcement learning algorithms.] (https://github.com/openai/gym)
+* [spinningup:an educational resource produced by OpenAI that makes it easier to learn about deep reinforcement learning](https://github.com/openai/spinningup)
+
+### 典型案例
+* [Emergent Tool Use from Multi-Agent Interaction](https://openai.com/blog/emergent-tool-use/)
