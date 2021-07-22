@@ -32,3 +32,4 @@ Ray provides a simple, universal API for building distributed applications.
 
 ### 典型案例
 * [Emergent Tool Use from Multi-Agent Interaction](https://openai.com/blog/emergent-tool-use/)
+* [AlphaGo](https://deepmind.com/research/case-studies/alphago-the-story-so-far)
