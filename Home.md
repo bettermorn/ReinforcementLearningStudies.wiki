@@ -34,3 +34,10 @@ Ray provides a simple, universal API for building distributed applications.
 ### 典型案例
 * [Emergent Tool Use from Multi-Agent Interaction](https://openai.com/blog/emergent-tool-use/)
 * [AlphaGo](https://deepmind.com/research/case-studies/alphago-the-story-so-far)
+* [OpenAI PPO](https://openai.com/blog/openai-baselines-ppo/)
+* [DeepMinde PPO:Google's DeepMind Is The Future, And Here's Why](https://youtu.be/gn4nRCC9TwQ)
+* [Vizdoom:Training Agent for First-Person Shooter Game with Actor-Critic Curriculum Learning](https://openreview.net/forum?id=Hk3mPK5gg&noteId=Hk3mPK5gg)
+* [Curiosity-driven Exploration by
+Self-supervised Prediction](https://pathak22.github.io/noreward-rl/)
+* [Chelsea Finn, Sergey Levine, Pieter Abbeel,  Guided Cost Learning: Deep Inverse Optimal Control via Policy Optimization, ICML, 2016](https://rll.berkeley.edu/gcl/)
+* [强化学习在机器人装配工艺中的应用](https://mp.weixin.qq.com/s/ImBorgWPClhJDD_wSQNNQw)
